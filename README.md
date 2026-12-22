@@ -6,7 +6,7 @@
 
 I build software, shape products, and turn ideas into dependable technology.
 
-[Personal Website](https://www.syedharis.pro) · [SYNNC](https://synnc.company) · [LinkedIn](https://www.linkedin.com/in/syedharismujtaba/)
+[Personal Website](https://www.syedharis.pro) · [synnc.](https://synnc.company) · [LinkedIn](https://www.linkedin.com/in/syedharismujtaba/)
 
 </div>
 
